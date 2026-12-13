@@ -119,4 +119,6 @@ export const HEALTH = [
     effect: { type: "lightning", layer: "front", params: { color: "#bfdbfe", frequency: 0.01 } } },
   { text: "Kept by the vet for study", emoji: "🔬", value: -4, category: "health",
     effect: { type: "vignette", layer: "front", params: { color: "#0f172a", opacity: 0.45 } } },
+  // Marvel slop: picked by a human.
+  { text: "Swallowed an Infinity Stone", emoji: "💎", value: -3, category: "health", effect: null },
 ];

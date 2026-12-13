@@ -328,4 +328,9 @@ export const CIRCUMSTANCE = [
   { text: "Found behind Waffle House", emoji: "🧇", value: 3, category: "circumstance", group: "homes", effect: null },
   { text: "Still on his ex-owner's family plan", emoji: "📱", value: -1, category: "circumstance", effect: null },
   { text: "Broke even in Vegas", emoji: "🎰", value: 1, category: "circumstance", effect: null },
+  // Marvel slop: picked by a human.
+  { text: "Got snapped. Came back five years later. Rent was due.", emoji: "🫰", value: -2, category: "circumstance", effect: null },
+  { text: "Watched Uncle Ben die in three reboots", emoji: "🕷️", value: -2, category: "circumstance", effect: null },
+  { text: "Did the homework: all eleven Disney+ shows", emoji: "📺", value: -3, category: "circumstance", effect: null },
+  { text: "Dead, but contractually back for Secret Wars", emoji: "🎭", value: 2, category: "circumstance", effect: null },
 ];

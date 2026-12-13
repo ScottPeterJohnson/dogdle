@@ -8,13 +8,21 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { handleBot, botPlayerId, CARD_TRIES } from "../src/bot.js";
 import { PLAYER_ID_RE } from "../src/keys.js";
-import { today, rollDailyDog } from "../src/roll.js";
+import { today, rollDailyDog, isFrogDay, isPuppyDay } from "../src/roll.js";
 import { BACKGROUNDS, QUALITY_TIERS, FROG_PHOTOS } from "../src/content/index.js";
 import { BREEDS } from "../src/breeds.js";
 import { setLogSink } from "../src/log.js";
 
 const TOKEN = "test-token-please-ignore";
-const USER = "123456789012345678";
+// Most of these expect today's roll to be a plain dog, but any fixed id is a frog or a
+// puppy on some days (a frog on 2026-12-13 failed four of them). So the test user is the
+// first id from a fixed start whose roll today is neither.
+const USER = (() => {
+  for (let n = 123456789012345678n; ; n++) {
+    const player = botPlayerId(String(n));
+    if (!isFrogDay(player, today()) && !isPuppyDay(player, today())) return String(n);
+  }
+})();
 const GUILD = "987654321098765432";
 
 // The sandbox has no network and no Cloudflare cache; both paths are meant to degrade to
@@ -453,13 +461,14 @@ const siteRequest = (e, path) =>
     worker.fetch(new Request(`https://dogdle.swampkat.com${path}`), e)
   );
 
-// Stored dogs on the first `days` days of August, as if the player had rolled them.
+// Stored dogs on the first `days` days of August, as if the player had rolled them. Dogs,
+// never frogs: a test that wants a frog adds its own.
 function seedDogs(e, days, user = USER) {
   const player = botPlayerId(user);
   for (let i = 1; i <= days; i++) {
     const date = `2026-08-${String(i).padStart(2, "0")}`;
     e.STORE.store.set(`roll:${player}:${date}`, {
-      value: JSON.stringify(rollDailyDog(player, date)),
+      value: JSON.stringify(rollDailyDog(player, date, { frog: false })),
       metadata: { date },
     });
   }

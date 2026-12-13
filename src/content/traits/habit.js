@@ -162,4 +162,9 @@ export const HABIT = [
   { text: "Turns off bad TV shows", emoji: "📺", value: 2, category: "habit", effect: null },
   { text: "Sighs like he pays rent", emoji: "😮", value: -1, category: "habit", effect: null },
   { text: "Licks windows. Has favourites.", emoji: "🪟", value: -2, category: "habit", effect: null },
+  // Marvel slop: picked by a human.
+  { text: "Says \"On your left\" every lap", emoji: "🏃", value: 1, category: "habit", effect: null },
+  { text: "Only says \"I am Groot\"", emoji: "🌱", value: 0, category: "habit", effect: null },
+  { text: "Fell asleep at the shawarma place after the credits", emoji: "🌯", value: 1, category: "habit", effect: null },
+  { text: "Ruins every funeral with a quip", emoji: "💬", value: -2, category: "habit", effect: null },
 ];

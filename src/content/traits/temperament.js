@@ -224,4 +224,9 @@ export const TEMPERAMENT = [
   { text: "Spoils the ending of movies", emoji: "📺", value: -3, category: "temperament", effect: null },
   { text: "Lets small dogs win tug-of-war", emoji: "🦴", value: 4, category: "temperament",
     effect: { type: "halo", layer: "subject", params: { color: "#fde68a", size: 12 } } },
+  // Marvel slop: picked by a human.
+  { text: "Can do this all day", emoji: "🛡️", value: 2, category: "temperament", effect: null },
+  { text: "Hulked out at the vet", emoji: "🟢", value: -3, category: "temperament", effect: null },
+  { text: "Thinks Thanos had a point", emoji: "🧤", value: -3, category: "temperament", effect: null },
+  { text: "Stops fighting if your mum is called Martha", emoji: "🪦", value: 1, category: "temperament", effect: null },
 ];

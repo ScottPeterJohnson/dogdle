@@ -246,4 +246,7 @@ export const CONDITION = [
   { text: "No visible knees", emoji: "📐", value: -1, category: "condition", effect: null },
   { text: "Quietly vibrating at all times", emoji: "🫨", value: -2, category: "condition",
     effect: { type: "wobble", layer: "subject", params: { period: 240 } } },
+  // Marvel slop: picked by a human.
+  { text: "Unworthy. Can't lift the hammer.", emoji: "🔨", value: -2, category: "condition", effect: null },
+  { text: "Mistaken for Rocket", emoji: "🦝", value: 1, category: "condition", effect: null },
 ];
