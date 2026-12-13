@@ -203,9 +203,9 @@ export const CONDITION = [
   { text: "Was fed. Is fine.", emoji: "🍚", value: 2, category: "condition", effect: null },
   // The trait tournament, round 1: picked by a human from ten writers' best.
   { text: "Weight recorded as \"yes\"", emoji: "⚖️", value: -1, category: "condition", effect: null },
-  { text: "Was bigger in the photos", emoji: "📸", value: -2, category: "condition", effect: null },
+  { text: "Was bigger in the photos", emoji: "📸", value: -1, category: "condition", effect: null },
   // The trait tournament, round 2.
-  { text: "Not the original dog", emoji: "🔄", value: -2, category: "condition", effect: null },
+  { text: "Not the original dog", emoji: "🔄", value: -1, category: "condition", effect: null },
   // The trait tournament, round 3.
   { text: "Receipt says 'dog (used)'", emoji: "🧾", value: -2, category: "condition", effect: null },
   // The trait tournament, round 4.
@@ -232,9 +232,9 @@ export const CONDITION = [
   { text: "Covered in mystery glitter", emoji: "✨", value: -2, category: "condition",
     effect: { type: "stars", layer: "front", params: { color: "#f472b6", count: 30, twinkle: 0.8 } } },
   { text: "Slightly magnetic", emoji: "⚙️", value: -1, category: "condition", effect: null },
-  { text: "Paws never get muddy. Odd.", emoji: "🐾", value: 4, category: "condition",
+  { text: "Paws never get muddy. Odd.", emoji: "🐾", value: 5, category: "condition",
     effect: { type: "halo", layer: "subject", params: { color: "#fde68a", size: 12 } } },
-  { text: "Always damp in one specific spot", emoji: "💧", value: -2, category: "condition", effect: null },
+  { text: "Always damp in one specific spot", emoji: "💧", value: -1, category: "condition", effect: null },
   { text: "Slightly warmer than allowed", emoji: "🌡️", value: -1, category: "condition",
     effect: { type: "rise", layer: "front", params: { color: "#fb923c", count: 14, speed: 0.5, sway: 1.5, size: 3, glow: true } } },
   { text: "Red-eye in photos. One eye.", emoji: "📸", value: -2, category: "condition", group: "camera",
@@ -242,11 +242,11 @@ export const CONDITION = [
   { text: "Too old to care", emoji: "🕰️", value: 2, category: "condition", group: "age", effect: null },
   { text: "Official reflective vest", emoji: "🚧", value: 2, category: "condition",
     effect: { type: "spotlight", layer: "front", params: { color: "#bef264", radius: 115, speed: 0.5 } } },
-  { text: "Leaves pawprints on dry concrete", emoji: "🧱", value: -2, category: "condition", effect: null },
+  { text: "Leaves pawprints on dry concrete", emoji: "🧱", value: -1, category: "condition", effect: null },
   { text: "No visible knees", emoji: "📐", value: -1, category: "condition", effect: null },
   { text: "Quietly vibrating at all times", emoji: "🫨", value: -2, category: "condition",
     effect: { type: "wobble", layer: "subject", params: { period: 240 } } },
   // Marvel slop: picked by a human.
-  { text: "Unworthy. Can't lift the hammer.", emoji: "🔨", value: -2, category: "condition", effect: null },
+  { text: "Unworthy. Can't lift the hammer.", emoji: "🔨", value: -1, category: "condition", effect: null },
   { text: "Mistaken for Rocket", emoji: "🦝", value: 1, category: "condition", effect: null },
 ];

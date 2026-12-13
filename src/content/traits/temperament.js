@@ -177,7 +177,7 @@ export const TEMPERAMENT = [
   { text: "Neither agrees nor disagrees", emoji: "☑️", value: -1, category: "temperament", effect: null },
   { text: "The neighbor waves. He nods.", emoji: "👋", value: 1, category: "temperament", effect: null },
   // The trait tournament, round 1: picked by a human from ten writers' best.
-  { text: "Forgives easily. Remembers everything.", emoji: "🐘", value: 3, category: "temperament", effect: null },
+  { text: "Forgives easily. Remembers everything.", emoji: "🐘", value: 4, category: "temperament", effect: null },
   // The trait tournament, round 2.
   { text: "Can read. Hiding it.", emoji: "📖", value: 2, category: "temperament", effect: null },
   { text: "Not invited to the squirrel's funeral", emoji: "🐿️", value: -2, category: "temperament", effect: null },
@@ -186,7 +186,7 @@ export const TEMPERAMENT = [
   // The trait tournament, round 3.
   { text: "Bark, translated: \"I know\"", emoji: "🔤", value: 2, category: "temperament", effect: null },
   { text: "Pleaded guilty to save time", emoji: "⚖️", value: 1, category: "temperament", effect: null },
-  { text: "Knows which floorboard you avoid", emoji: "🪵", value: -2, category: "temperament", effect: null },
+  { text: "Knows which floorboard you avoid", emoji: "🪵", value: -1, category: "temperament", effect: null },
   { text: "Remembers your previous owner. You're the first.", emoji: "🧠", value: -3, category: "temperament", effect: null },
   { text: "Taught a man to sit. Took years.", emoji: "🪑", value: 0, category: "temperament", effect: null },
   // ----- doorbell: one protocol when someone arrives -----
@@ -197,9 +197,9 @@ export const TEMPERAMENT = [
   // New doggo ideas: strong opinions, quiet decency, and petty grievances.
   { text: "Afraid of his own farts", emoji: "💨", value: -1, category: "temperament", effect: null },
   { text: "Deeply suspicious of plastic bags", emoji: "🛍️", value: -1, category: "temperament", effect: null },
-  { text: "Barks at the wind. Personal beef.", emoji: "🌬️", value: -2, category: "temperament", effect: null },
-  { text: "Waits for the crosswalk light", emoji: "🚦", value: 3, category: "temperament", effect: null },
-  { text: "Ends arguments with a shoe", emoji: "🥾", value: 4, category: "temperament",
+  { text: "Barks at the wind. Personal beef.", emoji: "🌬️", value: -1, category: "temperament", effect: null },
+  { text: "Waits for the crosswalk light", emoji: "🚦", value: 4, category: "temperament", effect: null },
+  { text: "Ends arguments with a shoe", emoji: "🥾", value: 5, category: "temperament",
     effect: { type: "rise", layer: "front", params: { color: "#fb7185", shape: "heart", count: 14, speed: 0.5, sway: 1.6, size: 8 } } },
   { text: "Holds grudges for fiscal quarters", emoji: "📉", value: -2, category: "temperament", effect: null },
   { text: "Fears vacuum. Respects mop.", emoji: "🧹", value: 0, category: "temperament", effect: null },
@@ -222,11 +222,11 @@ export const TEMPERAMENT = [
   { text: "Judges your taste in music", emoji: "🎶", value: -1, category: "temperament", effect: null },
   { text: "Gives life advice via eye contact", emoji: "🧠", value: 2, category: "temperament", effect: null },
   { text: "Spoils the ending of movies", emoji: "📺", value: -3, category: "temperament", effect: null },
-  { text: "Lets small dogs win tug-of-war", emoji: "🦴", value: 4, category: "temperament",
+  { text: "Lets small dogs win tug-of-war", emoji: "🦴", value: 5, category: "temperament",
     effect: { type: "halo", layer: "subject", params: { color: "#fde68a", size: 12 } } },
   // Marvel slop: picked by a human.
   { text: "Can do this all day", emoji: "🛡️", value: 2, category: "temperament", effect: null },
-  { text: "Hulked out at the vet", emoji: "🟢", value: -3, category: "temperament", effect: null },
+  { text: "Hulked out at the vet", emoji: "🟢", value: -2, category: "temperament", effect: null },
   { text: "Thinks Thanos had a point", emoji: "🧤", value: -3, category: "temperament", effect: null },
   { text: "Stops fighting if your mum is called Martha", emoji: "🪦", value: 1, category: "temperament", effect: null },
 ];
