@@ -333,4 +333,17 @@ export const CIRCUMSTANCE = [
   { text: "Watched Uncle Ben die in three reboots", emoji: "🕷️", value: -1, category: "circumstance", effect: null },
   { text: "Did the homework: all eleven Disney+ shows", emoji: "📺", value: -3, category: "circumstance", effect: null },
   { text: "Dead, but contractually back for Secret Wars", emoji: "🎭", value: 2, category: "circumstance", effect: null },
+  // Dark history: picked by a human, to go with the places.
+  { text: "Kept his head in 1793", emoji: "🪓", value: 3, category: "circumstance", effect: null },
+  { text: "Tried as a witch. Floated.", emoji: "🔥", value: -3, category: "circumstance", effect: null },
+  { text: "Warned Caesar. Ignored.", emoji: "🏛️", value: -1, category: "circumstance", effect: null },
+  { text: "Lost the house on a tulip", emoji: "🌷", value: -3, category: "circumstance", effect: null },
+  { text: "Was inside the horse at Troy", emoji: "🐎", value: 2, category: "circumstance", effect: null },
+  { text: "Ducked and covered. Didn't help.", emoji: "🪑", value: -2, category: "circumstance", effect: null },
+  { text: "Dug under the Berlin Wall. Came up in the wrong garden.", emoji: "🧱", value: -1, category: "circumstance", effect: null },
+  { text: "Fought in the Emu War. Lost.", emoji: "🪖", value: -2, category: "circumstance", effect: null },
+  { text: "Last to be invited to dinner, winter 1846", emoji: "🏔️", value: -3, category: "circumstance", effect: null },
+  { text: "Last seen at Roanoke", emoji: "🌳", value: -2, category: "circumstance", effect: null },
+  { text: "Buried with a bell on a string, just in case", emoji: "⚰️", value: -1, category: "circumstance", effect: null },
+  { text: "Went over Niagara Falls in a barrel", emoji: "🛢️", value: 2, category: "circumstance", effect: null },
 ];

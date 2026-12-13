@@ -229,4 +229,7 @@ export const TEMPERAMENT = [
   { text: "Hulked out at the vet", emoji: "🟢", value: -2, category: "temperament", effect: null },
   { text: "Thinks Thanos had a point", emoji: "🧤", value: -3, category: "temperament", effect: null },
   { text: "Stops fighting if your mum is called Martha", emoji: "🪦", value: 1, category: "temperament", effect: null },
+  // Dark history: picked by a human, to go with the places.
+  { text: "Kept playing as the ship went down", emoji: "🎻", value: 2, category: "temperament", effect: null },
+  { text: "Didn't press the button", emoji: "🚨", value: 4, category: "temperament", effect: null },
 ];

@@ -167,4 +167,7 @@ export const HABIT = [
   { text: "Only says \"I am Groot\"", emoji: "🌱", value: 0, category: "habit", effect: null },
   { text: "Fell asleep at the shawarma place after the credits", emoji: "🌯", value: 1, category: "habit", effect: null },
   { text: "Ruins every funeral with a quip", emoji: "💬", value: -1, category: "habit", effect: null },
+  // Dark history: picked by a human, to go with the places.
+  { text: "Stockpiled beans for Y2K. Still eating them.", emoji: "💾", value: -1, category: "habit", effect: null },
+  { text: "Held a séance. The dog answered.", emoji: "🕯️", value: 1, category: "habit", effect: null },
 ];

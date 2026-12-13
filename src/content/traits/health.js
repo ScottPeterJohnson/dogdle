@@ -121,4 +121,9 @@ export const HEALTH = [
     effect: { type: "vignette", layer: "front", params: { color: "#0f172a", opacity: 0.45 } } },
   // Marvel slop: picked by a human.
   { text: "Swallowed an Infinity Stone", emoji: "💎", value: -3, category: "health", effect: null },
+  // Dark history: picked by a human, to go with the places.
+  { text: "Survived the Black Death. Smug about it.", emoji: "🐀", value: 2, category: "health", effect: null },
+  { text: "Was bled with leeches. Felt worse.", emoji: "🩸", value: -2, category: "health", effect: null },
+  { text: "Drank the radium tonic. Glows a bit.", emoji: "🧪", value: -3, category: "health", effect: null },
+  { text: "Prescribed cigarettes by his doctor", emoji: "🚬", value: -2, category: "health", effect: null },
 ];
