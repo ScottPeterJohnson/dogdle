@@ -114,14 +114,15 @@ test("in a window, the holiday is a sprinkle that thickens toward the day", () =
     }
     return { traits: traits / n, places: places / n };
   };
-  // A few percent three weeks out, about one holiday trait per dog and a holiday place on
-  // a third of dogs the day before. Never most of a dog -- until the day itself.
+  // Hardly anything three weeks out; the day before, about one holiday trait for every two
+  // dogs and a holiday place on one in six. Never most of a dog -- until the day itself.
+  // (A third of dogs in holiday places all week before Christmas was too much.)
   const early = rate("2026-11-05");
   const eve = rate("2026-11-25");
-  assert.ok(early.traits > 0.05 && early.traits < 0.35, `three weeks out: ${early.traits} holiday traits a dog`);
-  assert.ok(eve.traits > 0.7 && eve.traits < 1.4, `the day before: ${eve.traits} holiday traits a dog`);
-  assert.ok(early.places > 0.02 && early.places < 0.15, `three weeks out: ${early.places} holiday places`);
-  assert.ok(eve.places > 0.25 && eve.places < 0.45, `the day before: ${eve.places} holiday places`);
+  assert.ok(early.traits > 0.03 && early.traits < 0.2, `three weeks out: ${early.traits} holiday traits a dog`);
+  assert.ok(eve.traits > 0.3 && eve.traits < 0.8, `the day before: ${eve.traits} holiday traits a dog`);
+  assert.ok(early.places > 0.01 && early.places < 0.08, `three weeks out: ${early.places} holiday places`);
+  assert.ok(eve.places > 0.1 && eve.places < 0.25, `the day before: ${eve.places} holiday places`);
 });
 
 test("on the holiday itself, it's holiday-maxxed", () => {

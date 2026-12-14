@@ -88,10 +88,11 @@ and is checked against `Intl`'s), a run-up, a run-down, and its own traits and p
 
 A dog in a window is dealt exactly as usual, then `seasonal()` in `src/roll.js` swaps some of
 it for the holiday's. It's a sprinkle that thickens toward the day: each trait slot, and the
-place, is more likely to be the holiday's the closer it is. Three weeks out, about one dog
-in six gets a holiday trait and one in twenty a holiday place; on the day itself, about one
-holiday trait per dog and a holiday place one time in three. (It launched guaranteeing every
-dog a holiday trait for the whole window, which swamped the everyday game.)
+place, is more likely to be the holiday's the closer it is. Three weeks out, hardly anything;
+the day before (and through a multi-day holiday like Hanukkah), about one holiday trait for
+every two dogs and a holiday place one time in six. (It launched guaranteeing every dog a
+holiday trait for the whole window, then gave a third of dogs a holiday place for a week
+before Christmas: both swamped the everyday game.)
 
 **The holiday itself is holiday-maxxed.** A season's `peak` days are Thanksgiving, the first
 night of Hanukkah, Christmas Day, the first day of Kwanzaa, and New Year's Eve and Day.

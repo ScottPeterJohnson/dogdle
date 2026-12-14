@@ -98,11 +98,12 @@ const pickCount = (rng, min, max) => min + Math.floor(rng() * (max - min + 1));
 // keeps its breed and name.
 //
 // A sprinkle, not a takeover: the closer the holiday, the likelier each trait slot and the
-// place are to be the holiday's. On the day itself that's about one holiday trait per dog
-// and a holiday place one time in three; three weeks out, one dog in six gets anything.
-// (It once guaranteed every dog a holiday trait and gave half of them on the day: too much.)
-const SEASON_PLACE = { base: 0.05, peak: 0.3 };
-const SEASON_TRAIT = { base: 0.02, peak: 0.15 };
+// place are to be the holiday's. The day before, that's about one holiday trait for every
+// two dogs and a holiday place one time in six; three weeks out, hardly anything. (It once
+// guaranteed every dog a holiday trait for the whole window, then gave a third of dogs a
+// holiday place for a week before Christmas: both swamped the everyday game.)
+const SEASON_PLACE = { base: 0.02, peak: 0.15 };
+const SEASON_TRAIT = { base: 0.01, peak: 0.08 };
 
 // Except on the holiday itself -- a season's `peak` days: Thanksgiving, Christmas Day, the
 // first night of Hanukkah, the first day of Kwanzaa, New Year's Eve and Day. Then it's
