@@ -14,9 +14,9 @@ Every dog is four independent rolls, combined:
 | Part | Source | Notes |
 |---|---|---|
 | **Breed** | `src/breeds.js` | ~130 breeds, each mapped to a [Dog CEO](https://dog.ceo/dog-api/) slug so a real photo exists. Rarity follows real-world prevalence — Labradors are common, Otterhounds are legendary. Scores 0 / +1 / +2 / +4 / +6 by rarity, with one exception below. |
-| **Background** | `src/content/backgrounds.js` | 102 scenes with their own rarity weights, deliberately flatter than the breed table so a boring scene only turns up ~30% of the time. |
-| **Name** | `src/content/names.js` | Flat pick from 3,006: 150 hand-picked, plus 2,856 real names off Seattle's dog licences (`dog-names.js`). |
-| **Traits** | `src/content/traits/` | 567 of them; 4–8 per dog, averaging 6, drawn without replacement. 151 belong to a **group** — see below. |
+| **Background** | `src/content/backgrounds.js` | 184 scenes with their own rarity weights, deliberately flatter than the breed table so a boring scene only turns up ~30% of the time. |
+| **Name** | `src/content/names.js` | Flat pick from 3,088: 232 hand-picked, plus 2,856 real names off Seattle's dog licences (`dog-names.js`). |
+| **Traits** | `src/content/traits/` | 745 of them; 4–8 per dog, averaging 6, drawn without replacement. 202 belong to a **group** — see below. |
 
 **Score** = the breed's value + the background's value + every trait's value. The content
 is balanced so the average dog scores **0** — see [Balance](#balance).
@@ -88,10 +88,11 @@ and is checked against `Intl`'s), a run-up, a run-down, and its own traits and p
 
 A dog in a window is dealt exactly as usual, then `seasonal()` in `src/roll.js` swaps some of
 it for the holiday's. It's a sprinkle that thickens toward the day: each trait slot, and the
-place, is more likely to be the holiday's the closer it is. Three weeks out, about one dog
-in six gets a holiday trait and one in twenty a holiday place; on the day itself, about one
-holiday trait per dog and a holiday place one time in three. (It launched guaranteeing every
-dog a holiday trait for the whole window, which swamped the everyday game.)
+place, is more likely to be the holiday's the closer it is. Three weeks out, hardly anything;
+the day before (and through a multi-day holiday like Hanukkah), about one holiday trait for
+every two dogs and a holiday place one time in six. (It launched guaranteeing every dog a
+holiday trait for the whole window, then gave a third of dogs a holiday place for a week
+before Christmas: both swamped the everyday game.)
 
 **The holiday itself is holiday-maxxed.** A season's `peak` days are Thanksgiving, the first
 night of Hanukkah, Christmas Day, the first day of Kwanzaa, and New Year's Eve and Day.
@@ -181,12 +182,12 @@ smells of one thing. A trait carrying a `group` blocks every other trait in that
 { text: "Starved", emoji: "🍽️", value: -5, category: "condition", group: "build", ... },
 ```
 
-Twenty-four groups, 151 traits: `build` (14), `fame` (11), `job` (11), `voice` (11),
-`pedigree` (10), `loyalty` (8), `mind` (7), `smell` (7), `money` (6), `nose` (6), `tail` (6),
-`age` (5), `coat` (5), `fetch` (5), `homes` (5), `speed` (5), `weather` (5), `camera` (4),
-`car` (4), `diet` (4), `training` (4), `omen` (3), `sleep` (3), `cats` (2). A blocked trait
-is dropped rather than retried, so the dog still gets its full four to eight — the pool is
-377 deep and six are drawn.
+Twenty-seven groups, 202 traits: `job` (17), `build` (16), `fame` (14), `voice` (13),
+`pedigree` (12), `loyalty` (9), `money` (9), `smell` (9), `homes` (8), `mind` (8), `coat` (7),
+`nose` (7), `tail` (7), `age` (6), `fetch` (6), `speed` (6), `training` (6), `camera` (5),
+`diet` (5), `sleep` (5), `weather` (5), `bath` (4), `car` (4), `doorbell` (4), `leash` (4),
+`cats` (3), `omen` (3). A blocked trait is dropped rather than retried, so the dog still gets
+its full four to eight — the pool is 691 deep and six are drawn.
 
 The bar for a group is that its members are **inherently exclusive** — not merely on a
 theme. A dog holds one rank in `fetch`, has one `job`, is one shape. Traits that merely
